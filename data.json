@@ -1,0 +1,224 @@
+{
+  "identity": {
+    "name": "Moon",
+    "username": "_mxvn_",
+    "title": "Builder • Developer • Prototyper",
+    "tagline": "I don't just learn technology. I build with it.",
+    "quote": "If I can imagine it, I can build it."
+  },
+
+  "about": {
+    "description": "Young developer and entrepreneur passionate about creating useful, scalable, and innovative digital products.",
+    "interests": [
+      "Game Development",
+      "AI Agents",
+      "Applications",
+      "Websites",
+      "Automation Tools",
+      "Discord Bots",
+      "Hardware Prototyping"
+    ]
+  },
+
+  "skills": {
+    "programming": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "HTML",
+      "CSS"
+    ],
+    "development": [
+      "Web Development",
+      "AI Development",
+      "API Integration",
+      "Database Design",
+      "Automation"
+    ],
+    "design": [
+      "Canva",
+      "UI/UX Design",
+      "Branding"
+    ],
+    "hardware": [
+      "Arduino",
+      "Prototyping",
+      "Electronics",
+      "Automation Systems"
+    ]
+  },
+
+  "projects": {
+    "games": [
+      {
+        "name": "Cognify",
+        "type": "Discord Multiplayer Quiz Game",
+        "status": "Inactive",
+        "description": "Quiz game with expandable categories built for Discord.",
+        "reason_inactive": "Lack of funding"
+      },
+      {
+        "name": "Chaos Core",
+        "type": "3D Multiplayer FPS",
+        "status": "Inactive",
+        "description": "Simple multiplayer first-person shooter built for fun.",
+        "reason_inactive": "Lack of funding"
+      }
+    ],
+
+    "ai_agents": [
+      {
+        "name": "HOM Agent",
+        "type": "Business AI Agent",
+        "status": "Completed",
+        "client": "HOM Automation Pvt. Ltd.",
+        "description": "AI agent developed for business operations and automation."
+      }
+    ],
+
+    "websites": [
+      {
+        "name": "mxvn.dev",
+        "url": "https://mxvn.dev",
+        "status": "Under Reconstruction",
+        "type": "Portfolio Website"
+      },
+      {
+        "name": "Wonderful Art and Crafts",
+        "url": "https://wonderfularts.wixsite.com/2023",
+        "status": "Completed",
+        "client": "Sister",
+        "type": "Business Website"
+      }
+    ],
+
+    "applications": [
+      {
+        "name": "Quotation Maker",
+        "type": "Desktop Application",
+        "client": "HOM Automation",
+        "status": "Completed"
+      },
+      {
+        "name": "To-Do List App",
+        "type": "Productivity Application",
+        "status": "Completed"
+      },
+      {
+        "name": "Jarvis Assistant",
+        "type": "AI Assistant",
+        "status": "In Development"
+      }
+    ],
+
+    "discord_bots": [
+      {
+        "name": "Knight",
+        "status": "Active",
+        "description": "All-purpose bot for Knight's Armour gaming community."
+      },
+      {
+        "name": "Cognify",
+        "status": "Inactive",
+        "description": "Quiz and activity bot.",
+        "reason_inactive": "Lack of funding"
+      },
+      {
+        "name": "Meme Dex",
+        "status": "Inactive",
+        "description": "BallsDex-inspired collection bot.",
+        "reason_inactive": "Project unsuccessful"
+      },
+      {
+        "name": "JJK Ascencion",
+        "status": "Partially Completed",
+        "description": "RPG bot project completed up to phase 4 of 8.",
+        "notes": "Client ended project midway."
+      },
+      {
+        "name": "ManageX",
+        "status": "Completed",
+        "description": "Management bot for a Discord seller.",
+        "notes": "Source code rights transferred under agreement."
+      }
+    ]
+  },
+
+  "services": {
+    "ai_automation": [
+      "Customer Support",
+      "Sales Assistance",
+      "WhatsApp Automation",
+      "Inventory Management",
+      "Business Operations",
+      "Workflow Automation"
+    ],
+    "discord_bots": [
+      "Moderation",
+      "Tournament Management",
+      "Giveaway Systems",
+      "Leaderboards",
+      "Ticket Systems",
+      "AI Integrations"
+    ],
+    "website_development": [
+      "Responsive Design",
+      "Performance Optimization",
+      "Modern UI/UX",
+      "Custom Features"
+    ]
+  },
+
+  "experience": [
+    {
+      "company": "HOM Automation Pvt. Ltd.",
+      "role": "Prototype Developer",
+      "projects": [
+        "Barrier Systems",
+        "Access Control Solutions",
+        "Custom Automation Projects"
+      ]
+    }
+  ],
+
+  "ventures": [
+    {
+      "name": "Knight's Armour",
+      "type": "Gaming Community & Tournament Platform",
+      "description": "Hosting tournaments, giveaways, rankings, and competitive gaming events.",
+      "website": "https://knightsamour.netlify.app"
+    }
+  ],
+
+  "statistics": {
+    "projects_built": "37+",
+    "websites_created": "5+",
+    "bots_developed": "7+",
+    "ai_agents_built": "3+",
+    "years_building": "8+"
+  },
+
+  "contact": {
+    "email": [
+      "sufiyan@mxvn.dev"
+    ],
+    "discord": "_mxvn_",
+    "github": "https://github.com/mxvn-vx21",
+    "portfolio": "https://mxvn.dev",
+    "portfolio_status": "Under Reconstruction"
+  },
+
+  "technologies": {
+    "languages": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "HTML",
+      "CSS"
+    ],
+    "tools": [
+      "Canva",
+      "Arduino"
+    ]
+  }
+}

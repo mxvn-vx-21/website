@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Moon — Builder · Developer · Prototyper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Noise overlay -->
+  <canvas id="noiseCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">_mxvn_</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-status"><span class="dot"></span> Available</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-tag reveal">Builder · Developer · Prototyper</div>
+      <h1 class="hero-name reveal delay-1">
+        <span class="line">I'm</span>
+        <span class="line accent-text">Moon.</span>
+      </h1>
+      <p class="hero-sub reveal delay-2">
+        I don't just learn technology.<br>
+        <strong>I build with it.</strong>
+      </p>
+      <div class="hero-stats reveal delay-3">
+        <div class="stat"><span class="stat-num" data-target="37">0</span><span>+</span><div class="stat-label">Projects</div></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num" data-target="8">0</span><span>+</span><div class="stat-label">Years</div></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num" data-target="7">0</span><span>+</span><div class="stat-label">Bots</div></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num" data-target="3">0</span><span>+</span><div class="stat-label">AI Agents</div></div>
+      </div>
+      <div class="hero-cta reveal delay-4">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring ring-1"></div>
+      <div class="orbit-ring ring-2"></div>
+      <div class="orbit-ring ring-3"></div>
+      <div class="orbit-center">
+        <span>M</span>
+      </div>
+      <div class="orbit-dot dot-1"></div>
+      <div class="orbit-dot dot-2"></div>
+      <div class="orbit-dot dot-3"></div>
+    </div>
+  </section>
+
+  <!-- WHAT I BUILD -->
+  <section class="builds-section">
+    <div class="section-label reveal">What I build</div>
+    <div class="builds-scroll">
+      <div class="builds-track">
+        <span>🎮 Games</span><span>//</span>
+        <span>🤖 AI Agents</span><span>//</span>
+        <span>💻 Applications</span><span>//</span>
+        <span>🌐 Websites</span><span>//</span>
+        <span>📱 Automation</span><span>//</span>
+        <span>🎯 Discord Bots</span><span>//</span>
+        <span>🔧 Prototypes</span><span>//</span>
+        <span>⚡ Hardware</span><span>//</span>
+        <span>🎮 Games</span><span>//</span>
+        <span>🤖 AI Agents</span><span>//</span>
+        <span>💻 Applications</span><span>//</span>
+        <span>🌐 Websites</span><span>//</span>
+        <span>📱 Automation</span><span>//</span>
+        <span>🎯 Discord Bots</span><span>//</span>
+        <span>🔧 Prototypes</span><span>//</span>
+        <span>⚡ Hardware</span><span>//</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects-section" id="projects">
+    <div class="section-header reveal">
+      <div class="section-label">Selected Work</div>
+      <h2>Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Discord Bots -->
+      <div class="project-card reveal" data-cat="discord">
+        <div class="card-cat">Discord Bot</div>
+        <div class="card-icon">🛡️</div>
+        <h3>Knight</h3>
+        <p>All-purpose Discord bot for Knight's Armour gaming community — moderation, tournaments, giveaways, leaderboards, and ticket systems.</p>
+        <div class="card-tags"><span>discord.js</span><span>Moderation</span><span>Gaming</span></div>
+      </div>
+
+      <div class="project-card reveal delay-1" data-cat="discord">
+        <div class="card-cat">Discord Bot · RPG</div>
+        <div class="card-icon">⚔️</div>
+        <h3>JJK Ascension</h3>
+        <p>Full RPG bot with 4 completed phases out of 8. Custom progression system, combat mechanics, and economy built from scratch for a client.</p>
+        <div class="card-tags"><span>RPG</span><span>discord.js</span><span>Economy</span></div>
+        <div class="card-badge available">Demo Available</div>
+      </div>
+
+      <div class="project-card reveal delay-2" data-cat="discord">
+        <div class="card-cat">Discord Game</div>
+        <div class="card-icon">🧠</div>
+        <h3>Cognify</h3>
+        <p>Multiplayer trivia game bot with unlimited custom categories. Built for in-chat competitive play across Discord communities.</p>
+        <div class="card-tags"><span>Multiplayer</span><span>Quiz</span><span>Gaming</span></div>
+      </div>
+
+      <div class="project-card reveal delay-3" data-cat="discord">
+        <div class="card-cat">Discord Bot · Commerce</div>
+        <div class="card-icon">🛒</div>
+        <h3>ManageX</h3>
+        <p>Fully-featured shop bot for in-game item sellers with ticket flows, admin confirmation, transaction logs and refund timers.</p>
+        <div class="card-tags"><span>Commerce</span><span>Tickets</span><span>Automation</span></div>
+      </div>
+
+      <!-- AI Agents -->
+      <div class="project-card reveal featured" data-cat="ai">
+        <div class="card-cat">AI Agent · Client Work</div>
+        <div class="card-icon">🏠</div>
+        <h3>HOM Agent</h3>
+        <p>Production AI agent deployed for homautomation.com — one of my first real client orders. Handles customer support, sales assistance, and business queries autonomously.</p>
+        <div class="card-tags"><span>AI</span><span>Customer Support</span><span>Sales</span><span>Client</span></div>
+        <div class="card-badge live">Live in Production</div>
+      </div>
+
+      <!-- Games -->
+      <div class="project-card reveal delay-1" data-cat="game">
+        <div class="card-cat">Game · FPS</div>
+        <div class="card-icon">🔫</div>
+        <h3>Chaos Core</h3>
+        <p>Multiplayer 3D first-person shooter built for fun with real-time networking, match management, and arena gameplay.</p>
+        <div class="card-tags"><span>3D</span><span>Multiplayer</span><span>FPS</span></div>
+      </div>
+
+      <!-- Apps -->
+      <div class="project-card reveal delay-2" data-cat="app">
+        <div class="card-cat">Desktop App · Client Work</div>
+        <div class="card-icon">📋</div>
+        <h3>Quotation Maker</h3>
+        <p>Desktop application built for HOM Automation to generate professional quotations quickly. Packaged as a standalone .exe.</p>
+        <div class="card-tags"><span>Desktop</span><span>Python</span><span>Client</span></div>
+        <div class="card-badge available">Exe Available</div>
+      </div>
+
+      <!-- Hardware -->
+      <div class="project-card reveal delay-3" data-cat="hardware">
+        <div class="card-cat">Hardware · Arduino</div>
+        <div class="card-icon">🔧</div>
+        <h3>Barrier & Gate Systems</h3>
+        <p>Physical prototypes including RFID swing gate, Arduino boom barrier, and automated parking system — built and deployed for HOM Automation.</p>
+        <div class="card-tags"><span>Arduino</span><span>RFID</span><span>Automation</span></div>
+        <div class="card-badge live">Deployed</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section" id="skills">
+    <div class="section-header reveal">
+      <div class="section-label">Capabilities</div>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <div class="skill-icon">⌨️</div>
+        <h4>Programming</h4>
+        <div class="skill-list">
+          <div class="skill-pill">JavaScript</div>
+          <div class="skill-pill">TypeScript</div>
+          <div class="skill-pill">Python</div>
+          <div class="skill-pill">HTML</div>
+          <div class="skill-pill">CSS</div>
+        </div>
+      </div>
+      <div class="skill-group reveal delay-1">
+        <div class="skill-icon">🌐</div>
+        <h4>Development</h4>
+        <div class="skill-list">
+          <div class="skill-pill">Web Development</div>
+          <div class="skill-pill">AI Development</div>
+          <div class="skill-pill">API Integration</div>
+          <div class="skill-pill">Database Design</div>
+          <div class="skill-pill">Automation</div>
+        </div>
+      </div>
+      <div class="skill-group reveal delay-2">
+        <div class="skill-icon">🎨</div>
+        <h4>Design</h4>
+        <div class="skill-list">
+          <div class="skill-pill">UI/UX Design</div>
+          <div class="skill-pill">Canva</div>
+          <div class="skill-pill">Branding</div>
+        </div>
+      </div>
+      <div class="skill-group reveal delay-3">
+        <div class="skill-icon">⚡</div>
+        <h4>Hardware</h4>
+        <div class="skill-list">
+          <div class="skill-pill">Arduino</div>
+          <div class="skill-pill">Prototyping</div>
+          <div class="skill-pill">Electronics</div>
+          <div class="skill-pill">Automation Systems</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="community-section reveal">
+    <div class="community-inner">
+      <div class="community-text">
+        <div class="section-label">Current Venture</div>
+        <h2>Knight's Armour</h2>
+        <p>A gaming community and tournament platform I run — hosting competitive events, giveaways, rankings, and a tight-knit group of gamers.</p>
+        <a href="https://knightsamour.netlify.app" target="_blank" class="btn-primary">Visit Community →</a>
+      </div>
+      <div class="community-visual">
+        <div class="shield">🛡️</div>
+        <div class="shield-rings">
+          <div class="shield-ring"></div>
+          <div class="shield-ring r2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERMINAL -->
+  <section class="terminal-section" id="terminal">
+    <div class="section-header reveal">
+      <div class="section-label">Interactive</div>
+      <h2>Ask Moon's AI</h2>
+      <p class="terminal-intro">Powered by AI — ask anything about Moon, his projects, skills, or experience.</p>
+    </div>
+    <div class="terminal-window reveal delay-1">
+      <div class="terminal-bar">
+        <div class="terminal-dots">
+          <span class="tdot red"></span>
+          <span class="tdot yellow"></span>
+          <span class="tdot green"></span>
+        </div>
+        <div class="terminal-title">moon@mxvn.dev — AI Terminal</div>
+        <button class="terminal-clear" id="termClear" title="Clear terminal">clear</button>
+      </div>
+      <div class="terminal-body" id="termBody">
+        <div class="term-line">
+          <span class="term-prompt">moon@mxvn ~</span>
+          <span class="term-cmd">$ ./start_session.sh</span>
+        </div>
+        <div class="term-output boot">
+          <span class="term-hi">Welcome to Moon's AI Terminal v1.0</span><br>
+          <span class="term-dim">Type a question and press Enter. Try: "What projects has Moon built?" or "What are his skills?"</span>
+        </div>
+        <div id="termHistory"></div>
+        <div class="term-input-row" id="termInputRow">
+          <span class="term-prompt">visitor@mxvn ~</span>
+          <span class="term-dollar">$</span>
+          <input type="text" id="termInput" class="term-input" placeholder="ask me anything..." autocomplete="off" spellcheck="false"/>
+          <button class="term-send" id="termSend">↵</button>
+        </div>
+      </div>
+    </div>
+    <div class="terminal-suggestions reveal delay-2">
+      <span class="sugg-label">Try asking:</span>
+      <button class="sugg-btn" data-q="What projects has Moon built?">What projects has Moon built?</button>
+      <button class="sugg-btn" data-q="What are Moon's skills?">What are Moon's skills?</button>
+      <button class="sugg-btn" data-q="Tell me about Knight's Armour">Tell me about Knight's Armour</button>
+      <button class="sugg-btn" data-q="How can I contact Moon?">How can I contact Moon?</button>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="section-header reveal">
+      <div class="section-label">Let's connect</div>
+      <h2>Get in Touch</h2>
+      <p class="contact-sub">If I can imagine it, I can build it.</p>
+    </div>
+    <div class="contact-cards">
+      <a href="mailto:sufiyan@mxvn.dev" class="contact-card reveal">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-label">Email</div>
+        <div class="contact-val">sufiyan@mxvn.dev</div>
+      </a>
+      <a href="https://discord.com/users/_mxvn_" target="_blank" class="contact-card reveal delay-1">
+        <div class="contact-icon">💬</div>
+        <div class="contact-label">Discord</div>
+        <div class="contact-val">_mxvn_</div>
+      </a>
+      <a href="https://github.com/mxvn-vx21" target="_blank" class="contact-card reveal delay-2">
+        <div class="contact-icon">🐙</div>
+        <div class="contact-label">GitHub</div>
+        <div class="contact-val">mxvn-vx21</div>
+      </a>
+      <a href="https://mxvn.dev" target="_blank" class="contact-card reveal delay-3">
+        <div class="contact-icon">🌐</div>
+        <div class="contact-label">Portfolio</div>
+        <div class="contact-val">mxvn.dev</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-left">Moon <span>(_mxvn_)</span></div>
+    <div class="footer-center">Developer · Builder · Entrepreneur</div>
+    <div class="footer-right">© 2025</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
